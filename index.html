@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acesso Restrito 🔞</title>
+  <meta name="description" content="Conteúdo exclusivo para maiores. Grupo secreto.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: #000;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+      text-align: center;
+    }
+    h1 { font-size: 2.2em; color: #ff0033; margin-bottom: 20px; }
+    p { font-size: 1.2em; margin-bottom: 30px; }
+    .btn {
+      background-color: #ff0055;
+      color: white;
+      padding: 15px 30px;
+      border: none;
+      font-size: 1.2em;
+      border-radius: 10px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background-color: #cc0044;
+    }
+    .timer {
+      font-size: 2em;
+      margin-bottom: 30px;
+      color: #00ff88;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 0.8em;
+      color: #666;
+    }
+  </style>
+  <!-- Pixel do Facebook -->
+  <!-- <script>INSERE TEU PIXEL AQUI</script> -->
+</head>
+<body>
+  <h1>⚠️ Acesso Restrito</h1>
+  <p>Esse grupo está viralizando entre os homens por um motivo: o conteúdo é diferente de tudo que já viram.<br><br>
+  Disponível apenas para maiores de 18 anos. Últimas vagas sendo liberadas AGORA.</p>
+
+  <div class="timer" id="countdown">05:00</div>
+
+  <a class="btn" href="https://t.me/carolzinhaaa69_bot?start=fb01" target="_blank">👉 Quero Entrar no Grupo</a>
+
+  <footer>
+    Conteúdo sigiloso. Nenhum material explícito nesta página.
+  </footer>
+
+  <script>
+    let time = 300;
+    const countdown = document.getElementById('countdown');
+
+    function updateTimer() {
+      const minutes = Math.floor(time / 60);
+      const seconds = time % 60;
+      countdown.textContent = `${minutes.toString().padStart(2,'0')}:${seconds.toString().padStart(2,'0')}`;
+      if (time > 0) time--;
+    }
+
+    setInterval(updateTimer, 1000);
+  </script>
+</body>
+</html>
